@@ -1,0 +1,6 @@
+{
+  "name": "ગુજરાતી પંચાંગ PRO",
+  "description": "સંપૂર્ણ દ્રિક-સિદ્ધાંત ગુજરાતી પંચાંગ, ૧૬ ચોઘડિયાં, વિક્રમ સંવત કેલેન્ડર, તહેવારો, શુભ મુહૂર્ત, કુંડળી અને જ્યોતિષી સહાયક",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
